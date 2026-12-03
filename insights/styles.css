@@ -475,3 +475,20 @@ body { font-size: 17px; }
   .cred-line { flex-direction: column; gap: 12px; }
   .media-list li { flex-direction: column; gap: 0; padding-bottom: 12px; }
 }
+
+/* ─── Dez/2026: degraus "Como começa" (3 colunas) e lista "Como a estrutura funciona" ─── */
+.doors--3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.doors--3 .door + .door { padding: 0 32px; }
+.doors--3 .door:first-child { padding-right: 32px; }
+.doors--3 .door:last-child { padding-right: 0; }
+.door .step { display: block; font-size: 12px; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase; color: var(--vectis-graphite); margin-bottom: 10px; }
+.model-list-title { font-family: var(--fs); font-weight: 500; font-size: 13px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--vectis-cool-gray); margin: 64px 0 0; }
+.model-list { list-style: none; padding: 0; margin: 16px 0 0; border-top: 1px solid var(--vectis-navy); }
+.model-list li { padding: 18px 0; border-bottom: 1px solid var(--vectis-stone); font-size: 16px; max-width: 72ch; }
+.model-list li strong { color: var(--vectis-navy); font-weight: 500; }
+@media (max-width: 900px) {
+  .doors--3 { grid-template-columns: minmax(0, 1fr); }
+  .doors--3 .door, .doors--3 .door + .door { padding: 0; border-left: 0; }
+  .doors--3 .door + .door { border-top: 1px solid var(--vectis-cool-gray); padding-top: 32px; margin-top: 32px; }
+}
+@media (max-width: 720px) { .model-list-title { margin-top: 44px; } }
