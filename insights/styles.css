@@ -300,7 +300,9 @@ main:has(#t-internacional:checked) .article-grid .card:not([data-trilha~="intern
 .site-foot .wrap { display: flex; justify-content: space-between; gap: 32px; flex-wrap: wrap; }
 .site-foot a { color: var(--vectis-cool-gray); display: inline-block; padding: 10px 0; min-height: 44px; }
 .site-foot .foot-links p { margin: 0; }
-.site-foot .social { display: flex; gap: 20px; flex-wrap: wrap; margin-top: 8px; }
+.site-foot .social { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 8px; }
+.site-foot .social a { display: inline-flex; align-items: center; justify-content: center; min-width: 44px; padding: 10px 0; }
+.site-foot .social svg { display: block; }
 .site-foot a:hover { color: var(--vectis-warm-white); }
 .site-foot .brand { font-family: var(--fd); font-size: 20px; color: var(--vectis-warm-white); }
 
