@@ -506,3 +506,6 @@ body { font-size: 17px; }
 .situ { padding-top: 24px; border-top: 0; }
 .situ-none { margin-top: 40px; max-width: 60ch; }
 .situ-none a { text-decoration: underline; text-decoration-color: var(--vectis-stone); text-underline-offset: 3px; }
+.prose .model-list, .article-body .model-list { padding-left: 0; list-style: none; }
+.prose .model-list li, .article-body .model-list li { padding-left: 0; margin-left: 0; }
+.prose .model-list li::before, .article-body .model-list li::before { content: none; }
