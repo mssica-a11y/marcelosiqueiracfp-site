@@ -497,7 +497,7 @@ body { font-size: 17px; }
 
 /* ─── Dez/2026: página /sobre ─── */
 .about-photo { margin: 0 0 48px; }
-.about-photo img { display: block; width: 100%; max-width: 280px; height: auto; border-radius: 0; }
+.about-photo img { display: block; width: 100%; max-width: 320px; height: auto; border-radius: 0; }
 .article-body .prose > h2 + p { margin-top: 0; }
 .about-note { margin-top: 32px; font-size: 16px; color: var(--vectis-cool-gray); }
 .about-note a { text-decoration: underline; text-decoration-color: var(--vectis-stone); text-underline-offset: 3px; }
