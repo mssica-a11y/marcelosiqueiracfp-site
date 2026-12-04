@@ -148,4 +148,16 @@
     <priority>0.8</priority>
   </url>
 
+  <!-- Institucional — 2026-12-04 -->
+  <url>
+    <loc>https://marcelosiqueiracfp.com.br/sobre</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://marcelosiqueiracfp.com.br/canais-oficiais</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.4</priority>
+  </url>
+
 </urlset>
