@@ -494,3 +494,10 @@ body { font-size: 17px; }
   .doors--3 .door + .door { border-top: 1px solid var(--vectis-cool-gray); padding-top: 32px; margin-top: 32px; }
 }
 @media (max-width: 720px) { .model-list-title { margin-top: 44px; } }
+
+/* ─── Dez/2026: página /sobre ─── */
+.about-photo { margin: 0 0 48px; }
+.about-photo img { display: block; width: 100%; max-width: 280px; height: auto; border-radius: 0; }
+.article-body .prose > h2 + p { margin-top: 0; }
+.about-note { margin-top: 32px; font-size: 16px; color: var(--vectis-cool-gray); }
+.about-note a { text-decoration: underline; text-decoration-color: var(--vectis-stone); text-underline-offset: 3px; }
