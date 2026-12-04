@@ -1,0 +1,705 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<!-- ════════════════════════════════════════════════════════════
+     Marcelo Siqueira CFP® / Insights — Artigo 10
+     Slug: /insights/imposto-minimo-alta-renda-600-mil
+     Brief: mcp-wealth-advisor/brand/briefs/2026-11-30-imposto-minimo-alta-renda.md (v2, 30/11/2026)
+     FAQ visível DEVE bater 1:1 com o FAQPage JSON-LD.
+     NÃO PUBLICADO. Atualizar para o ano-base seguinte em 1º/1/2027.
+
+     REVISÃO ANTES DE PUBLICAR: 28 pontos CONFERIR do brief (§13)
+     LEI   = https://www.planalto.gov.br/ccivil_03/_Ato2023-2026/2025/Lei/L15270.htm
+     QA    = https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/perguntas-e-respostas/dirf/manual_padrao_rfb_per_tributacao_cotin_v-19-12-2025.pdf
+     NOT   = https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/agosto/receita-federal-orienta-sobre-os-procedimentos-para-o-recolhimento-do-imposto-de-renda-retido-na-fonte-sobre-lucros-e-dividendos
+     FAQF  = https://www.gov.br/fazenda/pt-br/acesso-a-informacao/FAQAmpliaodaIsenodoImpostodeRendaetributaomnimadasaltasrendas.docx.pdf
+     PAGF  = https://www.gov.br/fazenda/pt-br/acesso-a-informacao/acoes-e-programas/medidas-de-fortalecimento-da-regra-fiscal/imposto-de-renda-de-pessoa-fisica-irpf-2013-tributacao-minima-da-alta-renda
+     L14754 = https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/Lei/L14754.htm
+     L7713 = https://www.planalto.gov.br/ccivil_03/leis/L7713.htm#art6
+     RFB   = https://www.gov.br/receitafederal/pt-br
+
+      1. Identidade da lei e vigência: Lei 15.270, de 26/11/2025, efeitos a partir de 1º/1/2026 (art. 8º). LEI
+      2. Nome oficial: "tributação mínima do IRPF" / "tributação anual de altas rendas"; IRPFM é sigla de mercado. LEI, QA
+      3. Limiar anual: soma dos rendimentos recebidos > R$ 600.000,00; exercício 2027, ano-calendário 2026 (art. 16-A caput; QA perg. 3). LEI, QA
+      4. Alíquota e fórmula: 10% a partir de R$ 1.200.000,00; rampa Alíquota % = (REND / 60.000) - 10 (art. 16-A, § 2º). LEI
+      5. Retenção mensal de 10% sobre o total quando mesma PJ paga > R$ 50.000,00 no mês à mesma PF (art. 6º-A, caput, §§ 1º e 2º; QA 4 e 5). LEI, QA, NOT
+      6. Lucros até 2025 fora da retenção e da base: condições cumulativas, inclusive exigibilidade e pagamento em 2026 a 2028 nos termos do ato (art. 6º-A, § 3º; art. 16-A, § 1º, XII; QA 7 a 9). LEI, QA
+      7. Composição da base: rendimentos recebidos, inclusive exclusivos/definitivos e isentos; deduz só o rol do § 1º, I a XII. LEI
+      8. Exclusões do § 1º (I, III, IV, V, VI, IX, X, XI, XII); conferir redação vigente dos incisos XIV e XXI do art. 6º da Lei 7.713. LEI, L7713
+      9. Deduções do § 3º: IRPF da declaração; IR exclusivo na fonte; IR da Lei 14.754; IR definitivo; redutor do art. 16-B. LEI
+     10. Ordem: § 3º, piso zero do § 4º, retenção do § 5º, saldo a pagar ou a restituir do § 6º; restituição abaixo de R$ 600 mil segundo a Receita (QA 4); não afirmar restituição automática acima do limiar. LEI, QA
+     11. Redutor do art. 16-B: tetos 34%/40%/45%, alíquota efetiva da PJ no exercício dos lucros, DFs "na forma de regulamento", cálculo simplificado (§ 6º), pré-preenchida (§ 7º); regulamento não localizado em 30/11/2026. LEI
+     12. Prazo de entrega da DIRPF 2027: não publicar data; IN não localizada em 30/11/2026. RFB
+     13. Prazo de recolhimento do IRRF pela empresa (QA 6; notícia de 06/08/2026, R-4010, código 1841). QA, NOT
+     14. Simples Nacional: retenção também se aplica, segundo a Receita (QA 10); atribuir à Receita. QA
+     15. Retenção sobre o total do mês, não só sobre o excedente (art. 6º-A caput; QA 5). LEI, QA
+     16. Não usar os exemplos de 5% (R$ 800 mil) e 8% (R$ 1 milhão) da página da Fazenda; FAQ da Fazenda equivale à fórmula, mas sua coluna de imposto é antes das deduções do § 3º. LEI, FAQF, PAGF
+     17. FAQ da Fazenda é material de divulgação; onde divergir, vale a lei. FAQF, LEI
+     18. Previdência (PGBL/VGBL): rol do § 1º não cita; não afirmar efeito na base. LEI
+     19. Bônus, RSU e stock options: não nomeados; inciso I inclui ganho líquido em bolsa/balcão no Brasil; não aplicar a ação listada fora. LEI, FAQF
+     20. JCP e outros não listados: não classificar de ofício. LEI
+     21. Capitalização de lucros ("emprego"): QA 12 a 14; não tratar "empregado" como "recebido" na base anual sem fonte. QA
+     22. Atualização do Q&A e normas posteriores (IN DIRPF 2027, regulamento do 16-B). QA, NOT, RFB
+     23. Rendimentos e ganhos no exterior na base, além da dedução do IR da Lei 14.754: não afirmar enquadramento. LEI, L14754
+     24. Holding: dividendos que passam por PJ intermediária; só como pergunta. LEI
+     25. Declaração conjunta e a soma dos R$ 600 mil; só como pergunta. LEI, RFB
+     26. PLR e 13º na base e o IR exclusivo deles como dedução; só como pergunta. LEI
+     27. Antecipar parcela de lucro de 2025 já aprovada: mantém ou quebra os termos do ato; só como pergunta. LEI, QA
+     28. Prazo final da regra e eventual lei posterior: reler texto vigente no Planalto antes de publicar. LEI, https://www.planalto.gov.br, RFB
+
+     PENDENTE DO MARCELO: exemplo numérico ilustrativo exigido pelo brief (valores dele, fórmula visível,
+     aviso das deduções do § 3º). Não foi incluído para não inventar números. Lugar previsto: depois da
+     fórmula, no H3 "A alíquota não é um degrau de 10%".
+     OG: insights/og/imposto-minimo.png gerado em 30/11/2026 (node og.js imposto-minimo); sem overflow.
+     ════════════════════════════════════════════════════════════ -->
+
+<title>Imposto mínimo de até 10%: o que decidir antes de 31/12</title>
+<meta name="description" content="Quem soma mais de R$ 600 mil em 2026 entra na tributação mínima de até 10% na declaração de 2027. O que decidir sobre dividendos, bônus e RSU até 31/12.">
+
+<link rel="canonical" href="https://marcelosiqueiracfp.com.br/insights/imposto-minimo-alta-renda-600-mil">
+
+<!-- Open Graph (LinkedIn / WhatsApp share cards) -->
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Marcelo Siqueira CFP®">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Imposto mínimo de até 10%: o que decidir antes de 31/12">
+<meta property="og:description" content="A tributação mínima aparece na declaração de 2027, mas a base fecha em 31/12. O que ainda dá para decidir sobre dividendos, bônus, RSU e o redutor da empresa.">
+<meta property="og:url" content="https://marcelosiqueiracfp.com.br/insights/imposto-minimo-alta-renda-600-mil">
+<meta property="og:image" content="https://marcelosiqueiracfp.com.br/insights/og/imposto-minimo.png">
+<meta property="article:published_time" content="2026-11-30">
+<meta property="article:author" content="Marcelo Siqueira">
+
+<!-- Twitter / X -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Imposto mínimo de até 10%: o que decidir antes de 31/12">
+<meta name="twitter:description" content="A base da tributação mínima fecha em 31/12. O calendário das decisões de fim de ano para founder e executivo.">
+<meta name="twitter:image" content="https://marcelosiqueiracfp.com.br/insights/og/imposto-minimo.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;1,9..40,400&display=swap">
+<link rel="stylesheet" href="/insights/styles.css">
+<!-- H1 com uma palavra em <em> dourado (skill landing-page-design); mesma regra de /teste-90-dias. -->
+<style>.article-head h1 em { font-style: italic; color: #9E7E2A; }</style>
+
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-32x32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#F6F3EC">
+
+<!-- ════════════════════════════════════════════════════════════
+     JSON-LD — @graph: Person → Organization → Article → FAQPage.
+     ════════════════════════════════════════════════════════════ -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://marcelosiqueiracfp.com.br/#marcelo-siqueira",
+      "name": "Marcelo Siqueira",
+      "givenName": "Marcelo",
+      "familyName": "Siqueira",
+      "jobTitle": "Planejador financeiro CFP®",
+      "description": "Planejador financeiro CFP® dedicado à arquitetura patrimonial de executivos com remuneração em equity, founders e famílias empresárias com patrimônio a partir de R$ 10 milhões. Modelo fee-only: sem prateleira de produto, remuneração paga pelo cliente.",
+      "hasCredential": [
+        {
+          "@type": "EducationalOccupationalCredential",
+          "@id": "https://marcelosiqueiracfp.com.br/#credencial-cfp",
+          "name": "CFP® — Certified Financial Planner",
+          "credentialCategory": "certification",
+          "recognizedBy": {
+            "@type": "Organization",
+            "name": "Planejar — Associação Brasileira de Planejamento Financeiro",
+            "url": "https://www.planejar.org.br"
+          }
+        }
+      ],
+      "worksFor": {
+        "@id": "https://marcelosiqueiracfp.com.br/#org"
+      },
+      "workLocation": {
+        "@type": "Place",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "São Paulo",
+          "addressRegion": "SP",
+          "addressCountry": "BR"
+        }
+      },
+      "knowsAbout": [
+        "Arquitetura patrimonial",
+        "Remuneração em equity (RSU e stock options)",
+        "Concentração acionária",
+        "Eventos de liquidez e venda de empresa",
+        "Planejamento sucessório e ITCMD",
+        "Holding familiar",
+        "Tributação de investimentos no exterior (Lei 14.754/2023)",
+        "Sucessão com bens e herdeiros no exterior"
+      ],
+      "knowsLanguage": "pt-BR",
+      "url": "https://marcelosiqueiracfp.com.br/",
+      "sameAs": [
+        "https://www.linkedin.com/in/marcelosiqueiracfp",
+        "https://www.youtube.com/@marcelosiqueiracfp",
+        "https://www.instagram.com/marcelosiqueiracfp"
+      ]
+    },
+    {
+      "@type": "ProfessionalService",
+      "@id": "https://marcelosiqueiracfp.com.br/#org",
+      "name": "Marcelo Siqueira CFP®",
+      "description": "Arquitetura patrimonial fee-only para executivos com remuneração em equity, founders e famílias empresárias, a partir de R$ 10 milhões de patrimônio. Sem prateleira de produto; remuneração paga pelo cliente.",
+      "url": "https://marcelosiqueiracfp.com.br/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://marcelosiqueiracfp.com.br/icon-512.png",
+        "width": 512,
+        "height": 512
+      },
+      "image": "https://marcelosiqueiracfp.com.br/insights/og/home.png",
+      "founder": {
+        "@id": "https://marcelosiqueiracfp.com.br/#marcelo-siqueira"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "São Paulo",
+        "addressRegion": "SP",
+        "addressCountry": "BR"
+      },
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "Brasil"
+        },
+        {
+          "@type": "City",
+          "name": "São Paulo"
+        }
+      ],
+      "priceRange": "Valor definido caso a caso, pela complexidade e pelo tamanho do patrimônio; acordado antecipadamente e pago pelo cliente.",
+      "knowsLanguage": "pt-BR",
+      "sameAs": [
+        "https://www.linkedin.com/in/marcelosiqueiracfp",
+        "https://www.youtube.com/@marcelosiqueiracfp",
+        "https://www.instagram.com/marcelosiqueiracfp"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://marcelosiqueiracfp.com.br/#website",
+      "name": "Marcelo Siqueira CFP®",
+      "url": "https://marcelosiqueiracfp.com.br/",
+      "inLanguage": "pt-BR",
+      "publisher": {
+        "@id": "https://marcelosiqueiracfp.com.br/#org"
+      }
+    },
+    {
+      "@type": "Blog",
+      "@id": "https://marcelosiqueiracfp.com.br/insights#blog",
+      "name": "Blog — Marcelo Siqueira CFP®",
+      "url": "https://marcelosiqueiracfp.com.br/insights",
+      "inLanguage": "pt-BR",
+      "publisher": {
+        "@id": "https://marcelosiqueiracfp.com.br/#org"
+      }
+    },
+    {
+      "@type": "Article",
+      "@id": "https://marcelosiqueiracfp.com.br/insights/imposto-minimo-alta-renda-600-mil#article",
+      "headline": "Imposto mínimo de até 10% para quem passa de R$ 600 mil no ano: o que decidir antes de 31/12",
+      "description": "Quem soma mais de R$ 600 mil em 2026 entra na tributação mínima de até 10% na declaração de 2027. O que decidir sobre dividendos, bônus e RSU até 31/12.",
+      "datePublished": "2026-11-30",
+      "dateModified": "2026-11-30",
+      "inLanguage": "pt-BR",
+      "author": {
+        "@id": "https://marcelosiqueiracfp.com.br/#marcelo-siqueira"
+      },
+      "publisher": {
+        "@id": "https://marcelosiqueiracfp.com.br/#org"
+      },
+      "image": "https://marcelosiqueiracfp.com.br/insights/og/imposto-minimo.png",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://marcelosiqueiracfp.com.br/insights/imposto-minimo-alta-renda-600-mil"
+      },
+      "about": [
+        {
+          "@type": "Thing",
+          "name": "Tributação mínima do Imposto sobre a Renda das Pessoas Físicas (Lei 15.270/2025)"
+        },
+        {
+          "@type": "Thing",
+          "name": "Retenção de 10% sobre lucros e dividendos"
+        },
+        {
+          "@type": "Thing",
+          "name": "Redutor do art. 16-B da Lei 9.250/1995"
+        },
+        {
+          "@type": "Thing",
+          "name": "Restricted Stock Units (RSU)"
+        }
+      ],
+      "isPartOf": {
+        "@id": "https://marcelosiqueiracfp.com.br/insights#blog"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://marcelosiqueiracfp.com.br/insights/imposto-minimo-alta-renda-600-mil#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Quem entra no imposto mínimo de até 10%?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Entra a pessoa física cuja soma de todos os rendimentos recebidos no ano-calendário seja superior a R$ 600.000,00, a partir do ano-calendário de 2026, com apuração na declaração do exercício de 2027. A alíquota só chega a 10% a partir de R$ 1.200.000,00; entre esses dois valores, ela sobe de forma linear, pela fórmula da Lei 15.270/2025. A base é larga (inclui rendimentos isentos e de tributação exclusiva, com as exclusões expressas da lei), e do imposto apurado ainda se abate o que já foi pago e, quando couber, o redutor dos lucros já tributados na empresa. Se o IR que você já paga cobrir o mínimo, o adicional é zero. Confira os valores e o enquadramento no texto da lei, com o seu contador. — Marcelo Siqueira, CFP®"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "A alíquota é sempre 10%?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não. A alíquota chega a 10% a partir de R$ 1.200.000,00 de rendimentos no ano. Entre R$ 600.000,00 e R$ 1.200.000,00, ela cresce de forma linear, pela fórmula da lei: Alíquota % = (REND / 60.000) − 10. E alíquota vezes base é o mínimo teórico, antes de abater o imposto já pago e o redutor."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Dividendos, bônus e RSU entram na conta?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Os dividendos pagos em 2026 entram, salvo os lucros de resultados até 2025 que cumpram as condições da lei. Bônus e RSU não são nomeados na lei: a base é a soma dos rendimentos recebidos, e o enquadramento de cada evento (vesting, entrega, venda no Brasil ou no exterior) deve ser confirmado com o contador."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Se a empresa já retém 10% no dividendo, ainda pago algo na declaração de 2027?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A retenção de 10% é um adiantamento, não o acerto final. Ela vale, a partir de 2026, quando uma mesma empresa paga a uma mesma pessoa física residente mais de R$ 50.000,00 de lucros e dividendos no mesmo mês, e incide sobre o total do mês. Se a soma anual ficar abaixo de R$ 600.000,00, a Receita Federal afirma que essa retenção pode ser restituída. Se a soma passar de R$ 600.000,00, a retenção entra no ajuste da declaração de 2027: primeiro chega-se ao mínimo devido (que não pode ser negativo); só depois a retenção entra no saldo a pagar ou a restituir. Como fica a retenção que passar do mínimo devido é conta para fazer com o contador, na declaração. O que define o adicional, se houver, é a conta anual, não a retenção do mês. — Marcelo Siqueira, CFP®"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "O imposto que a empresa já pagou (IRPJ e CSLL) reduz o que eu pago?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A Lei 15.270/2025 prevê um redutor quando a alíquota efetiva dos lucros na empresa, somada à alíquota efetiva da tributação mínima na pessoa física, ultrapassa o teto nominal de IRPJ e CSLL — 34% na regra geral, com percentuais maiores em alguns setores. O redutor não é automático: a lei o condiciona à apresentação de demonstrações financeiras, na forma de regulamento, e a Receita poderá calculá-lo na declaração pré-preenchida a partir do que a empresa informar. Para lucros de anos já encerrados, peça à empresa as demonstrações e a apuração do IRPJ e da CSLL. Para lucros de 2026, o exercício ainda não fechou: o que dá para pedir agora é o cronograma de fechamento, o regime e se a empresa vai usar o cálculo simplificado. Feche a conta com o contador. — Marcelo Siqueira, CFP®"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Um aporte em previdência reduz a base do imposto mínimo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A lei não diz que sim. A lista de exclusões da base é taxativa e não menciona contribuição a PGBL ou VGBL. O aporte pode reduzir o IRPF habitual, mas não dá para assumir que reduz a base da tributação mínima. Leve a pergunta ao contador."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Até quando preciso decidir, e quando isso aparece na declaração?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A base é a soma dos rendimentos recebidos até 31 de dezembro de 2026. A apuração aparece na declaração do exercício de 2027. A lei fixa o exercício e o ano-calendário, não a data de entrega da declaração, que depende de norma da Receita."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Se os dividendos passam por uma holding, o que muda?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "É uma pergunta para o contador e o advogado societário. A retenção mensal, como está escrita na lei, trata de uma empresa pagando a uma pessoa física. Quando há uma holding no meio, o efeito na retenção e na base anual precisa ser analisado no seu caso. Para o contexto da estrutura, veja se a holding familiar vale a pena."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Declaração conjunta muda a soma dos R$ 600 mil?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A lei fala na soma dos rendimentos recebidos pela pessoa física. Até a data deste texto, não localizei regra específica para a declaração em conjunto. Confirme com o contador antes de definir o formato da declaração."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Como entram PLR e 13º?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A lei não os nomeia. A base inclui rendimentos de tributação exclusiva na fonte, e a lei permite deduzir do mínimo o IR exclusivo na fonte sobre rendimentos da base. Como isso se aplica à sua PLR e ao seu 13º é pergunta para o contador."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Antecipar uma parcela de lucro de 2025 já aprovada quebra os termos originais da aprovação?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Depende do ato de aprovação e de como a antecipação for feita. A exclusão dos lucros até 2025 exige, entre outras condições, que o pagamento observe os termos previstos no ato de aprovação e que os valores sejam exigíveis nos termos da legislação civil ou empresarial. Leve a pergunta ao contador e ao advogado societário antes de pagar."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://marcelosiqueiracfp.com.br/insights/imposto-minimo-alta-renda-600-mil#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Início",
+          "item": "https://marcelosiqueiracfp.com.br/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://marcelosiqueiracfp.com.br/insights"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Imposto mínimo de até 10% para quem passa de R$ 600 mil no ano: o que decidir antes de 31/12",
+          "item": "https://marcelosiqueiracfp.com.br/insights/imposto-minimo-alta-renda-600-mil"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<script defer data-domain="marcelosiqueiracfp.com.br" src="https://plausible.io/js/script.js"></script>
+<script>window.plausible=window.plausible||function(){(window.plausible.q=window.plausible.q||[]).push(arguments)};document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a");if(!a)return;var h=a.getAttribute("href")||"";var o=new URLSearchParams(location.search).get("origem")||"";if(h.indexOf("wa.me/")>-1)plausible("CTA WhatsApp",{props:{pagina:location.pathname,origem:o}});else if(h.indexOf("mailto:")===0)plausible("CTA Email",{props:{pagina:location.pathname,origem:o}});else if(h.indexOf("beehiiv.com")>-1)plausible("CTA Newsletter",{props:{pagina:location.pathname,origem:o}})})</script>
+</head>
+
+<body>
+
+<!-- ─── NAV (shared across site) ─────────────────────────── -->
+<nav class="site-nav">
+  <a href="/" class="wordmark" aria-label="Marcelo Siqueira CFP® — início">
+    <span>Marcelo Siqueira</span><span class="cred">CFP®</span>
+  </a>
+  <div class="links">
+    <a href="/insights" aria-current="page">Blog</a>
+    <a href="/teste-90-dias">Teste dos 90 Dias</a>
+    <a href="/newsletter">Newsletter</a>
+  </div>
+  <a href="/contato" class="cta">Iniciar conversa</a>
+</nav>
+
+<!-- ─── CONVITE NEWSLETTER (topo) ────────────────────────── -->
+<aside class="news-top">
+  <div class="prose">
+    <p><strong>Investment Insights</strong> · quinzenal. Uma decisão patrimonial por edição, com o número na mesa.</p>
+    <a class="btn" href="https://newsletter-investment-insights.beehiiv.com" target="_blank" rel="noopener">Assinar</a>
+  </div>
+</aside>
+
+<!-- ─── ARTICLE HEADER ───────────────────────────────────── -->
+<header class="article-head">
+  <div class="prose">
+    <div class="eyebrow">Tributação · Ano-base 2026</div>
+    <h1>Imposto mínimo de até 10% para quem passa de R$ 600 mil no ano: o que <em>decidir</em> antes de 31/12</h1>
+    <div class="article-meta">
+      <span class="byline">Marcelo Siqueira, CFP®</span>
+      <span>·</span>
+      <time datetime="2026-11-30">30 de novembro de 2026</time>
+      <span>·</span>
+      <span>13 min de leitura</span>
+    </div>
+    <p class="dek">A tributação mínima de até 10% só aparece na declaração de 2027. Mas a base dela fecha em 31 de dezembro de 2026. Este texto não faz a conta do imposto. Ele organiza o calendário: o que ainda dá para decidir até o fim do ano, o que já não dá, e o que levar ao contador.</p>
+  </div>
+</header>
+
+<!-- ─── ARTICLE BODY ─────────────────────────────────────── -->
+<article class="article-body">
+  <div class="prose">
+
+    <p>Dezembro. O contador liga para falar da retenção de 10% nos dividendos que a empresa pagou ao longo do ano. No fim da conversa, sobre o resto, ele diz que "vai ter que ver isso aí" na declaração. Você desliga com a sensação de que perdeu um prazo que ninguém avisou.</p>
+
+    <p>Você não atrasou. A regra mudou no meio do jogo, e ninguém foi contratado para olhar o CPF junto com a empresa.</p>
+
+    <p>A tese deste texto cabe numa frase. <strong>O imposto mínimo não se decide na declaração de 2027. Ele se decide no que entra no CPF até 31 de dezembro.</strong></p>
+
+    <p>Antes de qualquer decisão, um filtro. A lei abate do mínimo o imposto de renda que você já deve na declaração e o IR exclusivo na fonte sobre os rendimentos da base (<a href="https://www.planalto.gov.br/ccivil_03/_Ato2023-2026/2025/Lei/L15270.htm" target="_blank" rel="noopener">art. 16-A, § 3º</a>). Se o IR que você já paga sobre salário, pró-labore e bônus cobrir o mínimo, o adicional é zero. Quem vive de remuneração tributada pela tabela pode estar nesse caso. A tensão aparece quando uma parte relevante da renda do ano veio de dividendo, de rendimento isento ou de ganho pouco tributado.</p>
+
+    <h2>Resposta curta: o que ainda dá para decidir até 31/12</h2>
+
+    <p>Se você só tem dois minutos, é isto:</p>
+
+    <ol>
+      <li>Somar o que já entrou no CPF em 2026 e projetar o que ainda entra até 31/12: dividendo de dezembro, bônus, 13º, vesting, rendimentos de aplicação e do exterior. Se o IR que você já paga cobrir o mínimo, o adicional é zero.</li>
+      <li>Separar o que é retenção mensal de dividendo (adiantamento) do que é a tributação anual (ajuste na declaração de 2027).</li>
+      <li>Levar ao contador e ao advogado societário a pergunta sobre a data e o formato do que a empresa ainda vai pagar em 2026: dividendo, pró-labore ou nada.</li>
+      <li>Olhar a data de bônus, vesting ou venda de ações, e o efeito de um aporte ou resgate de previdência, sem assumir que a previdência reduz a base.</li>
+      <li>Pedir à empresa os documentos do redutor do art. 16-B. Para exercícios já encerrados, as demonstrações financeiras e a apuração do IRPJ/CSLL. Para 2026, o exercício ainda não fechou: o cronograma de fechamento, o regime e se a empresa vai usar o cálculo simplificado.</li>
+    </ol>
+
+    <p><em>Este texto organiza as perguntas. A resposta para o seu caso sai da conta com o seu contador, sobre a lei e as normas da Receita citadas abaixo.</em></p>
+
+    <h2 id="como-a-regra-funciona">Como a regra funciona (o suficiente para decidir, não para calcular no lugar do contador)</h2>
+
+    <p>A regra vai aqui uma vez, inteira. As seções seguintes só apontam para cá.</p>
+
+    <h3>Quem entra</h3>
+
+    <p>A <a href="https://www.planalto.gov.br/ccivil_03/_Ato2023-2026/2025/Lei/L15270.htm" target="_blank" rel="noopener">Lei 15.270, de 26 de novembro de 2025</a>, alterou a Lei 9.250/1995 e produz efeitos desde 1º de janeiro de 2026. O texto fala em "tributação mínima do Imposto sobre a Renda das Pessoas Físicas". A sigla IRPFM, comum no mercado, não aparece na lei.</p>
+
+    <p>Entra a pessoa física cuja soma de todos os rendimentos recebidos no ano-calendário seja <a href="https://www.planalto.gov.br/ccivil_03/_Ato2023-2026/2025/Lei/L15270.htm" target="_blank" rel="noopener">superior a R$ 600.000,00</a>, a partir do exercício de 2027, ano-calendário de 2026 (art. 16-A da Lei 9.250/1995). A Receita confirma essa data na <a href="https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/perguntas-e-respostas/dirf/manual_padrao_rfb_per_tributacao_cotin_v-19-12-2025.pdf" target="_blank" rel="noopener">pergunta 3 do seu Perguntas e Respostas</a>. A lei fixa o exercício e o ano-calendário. A data de entrega da declaração depende de norma da Receita.</p>
+
+    <h3>A alíquota não é um degrau de 10%</h3>
+
+    <p>A alíquota só chega a 10% quando os rendimentos apurados são <a href="https://www.planalto.gov.br/ccivil_03/_Ato2023-2026/2025/Lei/L15270.htm" target="_blank" rel="noopener">iguais ou superiores a R$ 1.200.000,00</a>. Entre R$ 600.000,00 e R$ 1.200.000,00, ela cresce de forma linear, pela fórmula do <a href="https://www.planalto.gov.br/ccivil_03/_Ato2023-2026/2025/Lei/L15270.htm" target="_blank" rel="noopener">art. 16-A, § 2º</a>:</p>
+
+    <div class="callout">
+      <span class="label">Fórmula da lei</span>
+      <p><strong>Alíquota % = (REND / 60.000) − 10</strong></p>
+      <p>REND é a soma dos rendimentos apurada na forma da lei, descrita logo abaixo.</p>
+    </div>
+
+    <p>Alíquota vezes base é o mínimo teórico, não o que você paga a mais. Desse valor ainda saem as deduções do § 3º, que vêm adiante.</p>
+
+    <h3>O que entra na base e o que a lei tira</h3>
+
+    <p>A base começa larga. Entram os rendimentos recebidos no ano, inclusive os de tributação exclusiva ou definitiva e os isentos ou sujeitos a alíquota zero ou reduzida, além do resultado da atividade rural. Dessa soma só se tira o que está no rol do <a href="https://www.planalto.gov.br/ccivil_03/_Ato2023-2026/2025/Lei/L15270.htm" target="_blank" rel="noopener">art. 16-A, § 1º</a>, incisos I a XII. Se não está no rol, não sai.</p>
+
+    <p>Entram, conforme o art. 16-A, § 1º:</p>
+    <ul>
+      <li>salário, pró-labore e bônus, como rendimentos recebidos;</li>
+      <li>os dividendos pagos em 2026, inclusive os de lucros de 2025 que não cumpram as condições do inciso XII;</li>
+      <li>rendimentos de aplicações tributadas;</li>
+      <li>pela exceção do inciso I, os ganhos em bolsa ou balcão organizado no Brasil tributados como ganho líquido.</li>
+    </ul>
+
+    <p>Saem, entre outros, conforme o art. 16-A, § 1º:</p>
+    <ul>
+      <li>ganhos de capital, exceto os de bolsa ou balcão no Brasil tributados como ganho líquido (inciso I). Por isso o ganho na <a href="/patrimonio-apos-vender-empresa">venda da empresa</a>, em regra, fica fora;</li>
+      <li>doação em adiantamento de legítima e herança (III); poupança, LCI, LCA, CRI, CRA e os demais títulos listados, e FII e Fiagro que cumpram os requisitos (IV a VI);</li>
+      <li>indenizações por acidente de trabalho e por danos materiais ou morais, ressalvados os lucros cessantes (IX), e os isentos do art. 6º, XIV e XXI, da <a href="https://www.planalto.gov.br/ccivil_03/leis/L7713.htm#art6" target="_blank" rel="noopener">Lei 7.713/1988</a> (X);</li>
+      <li>rendimentos de títulos e valores mobiliários isentos ou a alíquota zero, exceto os de ações e participações societárias (XI);</li>
+      <li>os lucros e dividendos de resultados até 2025, nas condições do inciso XII.</li>
+    </ul>
+
+    <p>As condições do inciso XII, no texto da lei: lucros e dividendos (a) relativos a resultados apurados até o ano-calendário de 2025; (b) cuja distribuição tenha sido aprovada até 31 de dezembro de 2025 pelo órgão societário competente; e (c) cujo pagamento, crédito, emprego ou entrega ocorra nos anos-calendário de 2026, 2027 e 2028, observados os termos previstos no ato de aprovação, e que sejam exigíveis nos termos da legislação civil ou empresarial (art. 16-A, § 1º, XII, e <a href="https://www.planalto.gov.br/ccivil_03/_Ato2023-2026/2025/Lei/L15270.htm" target="_blank" rel="noopener">art. 6º-A, § 3º</a>). A Receita trata essas condições como cumulativas nas <a href="https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/perguntas-e-respostas/dirf/manual_padrao_rfb_per_tributacao_cotin_v-19-12-2025.pdf" target="_blank" rel="noopener">perguntas 7 a 9</a>.</p>
+
+    <p>Bônus, RSU, juros sobre capital próprio, previdência e rendimentos no exterior não aparecem pelo nome nesse artigo da lei. O enquadramento de cada um é conversa com o contador, e está nas decisões abaixo.</p>
+
+    <h3>O imposto que você já pagou e o redutor da empresa</h3>
+
+    <p>Do valor apurado (alíquota × base), o <a href="https://www.planalto.gov.br/ccivil_03/_Ato2023-2026/2025/Lei/L15270.htm" target="_blank" rel="noopener">§ 3º do art. 16-A</a> manda deduzir:</p>
+    <ul>
+      <li>o IRPF devido na declaração;</li>
+      <li>o IR exclusivo na fonte sobre rendimentos que estão na base;</li>
+      <li>o IR apurado pela <a href="https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/Lei/L14754.htm" target="_blank" rel="noopener">Lei 14.754/2023</a>, das aplicações e entidades no exterior (veja o texto sobre a <a href="/insights/lei-14754-executivo-conta-exterior">Lei 14.754 e a conta no exterior</a>);</li>
+      <li>outros IRs pagos de forma definitiva sobre rendimentos da base;</li>
+      <li>o redutor do art. 16-B.</li>
+    </ul>
+
+    <p>A ordem depois disso importa. Se a conta der negativa, o mínimo devido é zero (§ 4º). Só então entra a retenção mensal de dividendos do art. 6º-A (§ 5º), e o resultado vai para o saldo a pagar ou a restituir da declaração (§ 6º). Como esse saldo fica no seu caso é conta do contador, sobre a lei e as normas que a Receita ainda vai publicar.</p>
+
+    <p>O redutor existe para que o mesmo lucro não pague demais nas duas pontas. Se a alíquota efetiva da empresa (IRPJ e CSLL devidos sobre o lucro contábil, no exercício a que o lucro se refere) somada à alíquota efetiva da sua tributação mínima passar do teto nominal, a lei prevê um redutor sobre aqueles dividendos. O teto é de <a href="https://www.planalto.gov.br/ccivil_03/_Ato2023-2026/2025/Lei/L15270.htm" target="_blank" rel="noopener">34% na regra geral, e de 40% ou 45%</a> para seguradoras e instituições financeiras. O redutor não é automático: depende de demonstrações financeiras, "na forma de regulamento" (art. 16-B, § 4º). A Receita poderá calculá-lo na declaração pré-preenchida, a partir do que a empresa informar (§ 7º). Até a data deste texto, não localizei esse regulamento publicado.</p>
+
+    <h3>A retenção de 10% no dividendo mensal não é o imposto final</h3>
+
+    <p>Desde janeiro de 2026, quando uma mesma empresa paga a uma mesma pessoa física residente <a href="https://www.planalto.gov.br/ccivil_03/_Ato2023-2026/2025/Lei/L15270.htm" target="_blank" rel="noopener">mais de R$ 50.000,00</a> de lucros e dividendos no mesmo mês, ela retém 10% <strong>sobre o total</strong> do mês, sem deduções (art. 6º-A; <a href="https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/perguntas-e-respostas/dirf/manual_padrao_rfb_per_tributacao_cotin_v-19-12-2025.pdf" target="_blank" rel="noopener">perguntas 4 e 5 da Receita</a>). Houve mais de um pagamento no mês? A retenção é recalculada sobre a soma. A empresa recolhe esse IR no prazo que a Receita <a href="https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/agosto/receita-federal-orienta-sobre-os-procedimentos-para-o-recolhimento-do-imposto-de-renda-retido-na-fonte-sobre-lucros-e-dividendos" target="_blank" rel="noopener">detalhou em agosto de 2026</a>. É prazo dela, não seu.</p>
+
+    <p>Segundo a Receita (<a href="https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/perguntas-e-respostas/dirf/manual_padrao_rfb_per_tributacao_cotin_v-19-12-2025.pdf" target="_blank" rel="noopener">pergunta 10</a>), a retenção vale também para a distribuição feita por empresa do Simples Nacional, na mesma hipótese.</p>
+
+    <p>A retenção olha o mês e a dupla empresa–sócio. A tributação mínima olha o ano inteiro e todos os seus rendimentos. Se a soma anual ficar abaixo de R$ 600 mil, a Receita afirma (<a href="https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/perguntas-e-respostas/dirf/manual_padrao_rfb_per_tributacao_cotin_v-19-12-2025.pdf" target="_blank" rel="noopener">pergunta 4</a>) que a retenção pode ser restituída. Se passar, a retenção entra no ajuste da declaração, na ordem descrita acima. Isso é contexto para a conversa com o contador, não um convite para fragmentar pagamentos.</p>
+
+    <h2>As decisões de fim de ano (perguntas para levar ao profissional, não conselho tributário)</h2>
+
+    <p>Cada item abaixo é uma pergunta. A regra está na <a href="#como-a-regra-funciona">seção anterior</a>. Aqui entra o que está em jogo e quem responde.</p>
+
+    <h3>Adiantar, atrasar ou parcelar a distribuição de dividendos de 2026?</h3>
+
+    <p>A base anual é a soma dos rendimentos recebidos no ano. Pagar em janeiro de 2027 leva o valor para outro ano-base, não para fora da regra: o lucro de 2026 não tem a exclusão que protegeu os lucros até 2025. Adiar não é economia por definição. Pode só empurrar o mesmo problema doze meses, e mexe no caixa da empresa e no seu.</p>
+
+    <p>Se a empresa pensa em capitalizar o lucro em vez de distribuir, a Receita trata o tema em perguntas próprias (<a href="https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/perguntas-e-respostas/dirf/manual_padrao_rfb_per_tributacao_cotin_v-19-12-2025.pdf" target="_blank" rel="noopener">12 a 14</a>). Quem responde: o contador e o advogado societário, à luz do caixa da empresa e do ato societário.</p>
+
+    <h3>Pró-labore, dividendo ou uma mistura?</h3>
+
+    <p>O pró-labore já sofre IR na fonte e gera encargos na empresa. O dividendo de 2026 entra na base da tributação mínima e pode sofrer a retenção de 10% no mês (<a href="#como-a-regra-funciona">regra acima</a>). O redutor do art. 16-B só olha lucros e dividendos. Não existe um mix certo neste texto. A pergunta é outra: dado o que já saiu em 2026, o que ainda faz sentido pagar neste ano? Como a retirada do sócio entra no resto do patrimônio está na página <a href="/founder">para o founder e a família empresária</a>.</p>
+
+    <h3>Bônus e RSU: a data em que entram no CPF</h3>
+
+    <p>A lei não nomeia bônus nem RSU. A base é a soma dos rendimentos recebidos, e é aí que eles precisam ser enquadrados, com fonte. Quase sempre é a empresa que decide a data do bônus e do vesting, não você. O que costuma estar na sua mão é a data da venda.</p>
+
+    <p>Venda de ação na B3, tributada como ganho líquido, fica fora da exclusão geral de ganho de capital. Ou seja, entra na base (<a href="https://www.planalto.gov.br/ccivil_03/_Ato2023-2026/2025/Lei/L15270.htm" target="_blank" rel="noopener">art. 16-A, § 1º, I</a>). Ação de RSU listada fora do Brasil é outro regime, e essa exceção não decide o caso por si. Leve ao contador junto com a <a href="/insights/lei-14754-executivo-conta-exterior">Lei 14.754/2023</a>.</p>
+
+    <p>O imposto da RSU em si está no texto sobre <a href="/insights/rsu-saida-empresa-imposto-de-renda">RSU e imposto de renda</a>; o das stock options, no texto sobre o <a href="/insights/tema-1226-stj-stock-options-executivo">Tema 1.226 do STJ</a>. Se você está saindo da empresa neste fim de ano, as duas coisas se somam: veja também <a href="/insights/saida-da-empresa-rsu-previdencia-indenizacao">o que decidir nos primeiros 90 dias da saída</a>. O trabalho com o <a href="/executivo">executivo com equity</a> está no site.</p>
+
+    <h3>A previdência reduz a base do imposto mínimo?</h3>
+
+    <p>A lista de exclusões do art. 16-A, § 1º, é taxativa e não menciona contribuição a PGBL ou VGBL. Por isso, não dá para assumir que o aporte de dezembro reduz a base da tributação mínima, ainda que possa reduzir o IRPF habitual. O resgate, por sua vez, é rendimento recebido, salvo alguma exclusão específica que precisa ser conferida. Pergunta aberta para o contador, não premissa.</p>
+
+    <h3>O redutor do art. 16-B: o que pedir à empresa agora</h3>
+
+    <p>Sem demonstrações financeiras e sem a apuração da alíquota efetiva da empresa, o redutor pode não estar disponível. A Receita poderá calculá-lo na pré-preenchida, mas isso não dispensa você de pedir os números.</p>
+    <ul>
+      <li><strong>Lucros de exercícios já encerrados:</strong> demonstrações financeiras, IRPJ e CSLL devidos e lucro contábil antes dos tributos.</li>
+      <li><strong>Lucros de 2026:</strong> o exercício ainda não fechou. Peça o cronograma de fechamento, a confirmação do regime (lucro real, presumido ou Simples) e se a empresa vai usar o cálculo simplificado previsto no art. 16-B, § 6º.</li>
+    </ul>
+
+    <h2>O que já não dá para desfazer</h2>
+
+    <p>A janela para aprovar a distribuição de lucros de 2025 e anteriores fechou em 31 de dezembro de 2025. Esses lucros só ficam fora da base anual e da retenção se cumprirem todas as condições <a href="#como-a-regra-funciona">descritas acima</a>, inclusive a exigibilidade nos termos da legislação civil ou empresarial e o pagamento nos termos previstos no ato de aprovação, até 2028 (<a href="https://www.planalto.gov.br/ccivil_03/_Ato2023-2026/2025/Lei/L15270.htm" target="_blank" rel="noopener">art. 6º-A, § 3º, e art. 16-A, § 1º, XII</a>; <a href="https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/perguntas-e-respostas/dirf/manual_padrao_rfb_per_tributacao_cotin_v-19-12-2025.pdf" target="_blank" rel="noopener">perguntas 7 a 9 da Receita</a>).</p>
+
+    <p>Hoje, o que cabe é cumprir o cronograma já aprovado, não reabrir a aprovação. Uma decisão real de dezembro é outra: antecipar uma parcela já aprovada mantém ou quebra os termos do ato de aprovação? Pergunta para o contador e o advogado societário, antes de pagar. Capitalizar lucro ou devolver capital também tem tratamento próprio na Receita, e não cabe resumir aqui.</p>
+
+    <h2>Checklist até 31/12</h2>
+
+    <p>Para salvar ou imprimir. A coluna que importa é a terceira: o que não volta depois do dia 31.</p>
+
+    <div class="table-wrap">
+      <table class="decision-table decision-table--wrap">
+        <thead>
+          <tr><th>Item</th><th>O que está em jogo</th><th>Reversível depois de 31/12?</th><th>Quem olha com você</th></tr>
+        </thead>
+        <tbody>
+          <tr><td data-label="Item">Soma do que já entrou e projeção até 31/12 (dividendo de dezembro, bônus, 13º, PLR, vesting, aplicações, exterior)</td><td data-label="O que está em jogo">Se você passa de <a href="https://www.planalto.gov.br/ccivil_03/_Ato2023-2026/2025/Lei/L15270.htm" target="_blank" rel="noopener">R$ 600 mil</a> e se o IR já pago cobre o mínimo</td><td data-label="Reversível depois de 31/12?"><strong>Não</strong> para o que já entrou. A projeção orienta o resto</td><td data-label="Quem olha com você">Contador e planejador</td></tr>
+          <tr><td data-label="Item">Distribuição de dividendo de 2026 ainda não paga</td><td data-label="O que está em jogo">Em que ano-base o valor entra; retenção do mês</td><td data-label="Reversível depois de 31/12?"><strong>Não</strong>, depois de pago</td><td data-label="Quem olha com você">Contador e advogado societário</td></tr>
+          <tr><td data-label="Item">Mix pró-labore e dividendo do que falta pagar</td><td data-label="O que está em jogo">IR na fonte e encargos, de um lado; base da tributação mínima e retenção, do outro</td><td data-label="Reversível depois de 31/12?"><strong>Não</strong> para o que já foi pago</td><td data-label="Quem olha com você">Contador</td></tr>
+          <tr><td data-label="Item">Data de bônus, vesting e venda de ações (B3 ou exterior)</td><td data-label="O que está em jogo">Em que ano o rendimento ou o ganho entra; enquadramento da venda no exterior</td><td data-label="Reversível depois de 31/12?">Venda feita é definitiva. Bônus e vesting, em geral, a empresa decide</td><td data-label="Quem olha com você">Contador e planejador</td></tr>
+          <tr><td data-label="Item">Aporte ou resgate de previdência</td><td data-label="O que está em jogo">Efeito na base não definido pela lei; resgate é rendimento recebido</td><td data-label="Reversível depois de 31/12?"><strong>Não</strong> para o resgate</td><td data-label="Quem olha com você">Contador e planejador</td></tr>
+          <tr><td data-label="Item">Pedido à empresa para o redutor</td><td data-label="O que está em jogo">Exercícios encerrados: demonstrações e apuração. 2026: cronograma, regime, cálculo simplificado</td><td data-label="Reversível depois de 31/12?"><strong>Sim</strong>, mas sem os números o redutor pode não estar disponível</td><td data-label="Quem olha com você">Contador da empresa e advogado societário</td></tr>
+          <tr><td data-label="Item">Rendimentos e aplicações no exterior</td><td data-label="O que está em jogo">Dedução do IR da <a href="/insights/lei-14754-executivo-conta-exterior">Lei 14.754</a> e enquadramento na base</td><td data-label="Reversível depois de 31/12?"><strong>Não</strong> para o que já foi recebido</td><td data-label="Quem olha com você">Contador</td></tr>
+          <tr><td data-label="Item">Lucros de 2025 aprovados e ainda a pagar (inclusive a pergunta de antecipar parcela)</td><td data-label="O que está em jogo">Manter as condições da exclusão desses lucros</td><td data-label="Reversível depois de 31/12?"><strong>Não</strong>, depois de pago</td><td data-label="Quem olha com você">Contador e advogado societário</td></tr>
+          <tr><td data-label="Item">Dividendos que passam por holding</td><td data-label="O que está em jogo">O que muda na retenção e na base anual quando há uma empresa no meio</td><td data-label="Reversível depois de 31/12?">Pergunta aberta</td><td data-label="Quem olha com você">Contador e advogado societário</td></tr>
+          <tr><td data-label="Item">Declaração conjunta</td><td data-label="O que está em jogo">Como se soma o limiar de R$ 600 mil</td><td data-label="Reversível depois de 31/12?">Pergunta aberta</td><td data-label="Quem olha com você">Contador</td></tr>
+          <tr><td data-label="Item">Pasta para o contador</td><td data-label="O que está em jogo">IRRF dos dividendos mês a mês, atos de 2025 com o cronograma, extratos de vesting e de venda, informes de rendimento, de previdência e do exterior</td><td data-label="Reversível depois de 31/12?"><strong>Sim</strong>, mas juntar leva tempo</td><td data-label="Quem olha com você">Você</td></tr>
+          <tr><td data-label="Item">Caixa para um eventual ajuste na declaração de 2027</td><td data-label="O que está em jogo">De onde sai o dinheiro, sem vender às pressas</td><td data-label="Reversível depois de 31/12?"><strong>Sim</strong></td><td data-label="Quem olha com você">Planejador</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>Quem fecha a conta</h2>
+
+    <p>O contador vê a apuração e a declaração. O advogado societário vê o ato de distribuição e as demonstrações. O banco vê a carteira. Cada um faz bem a sua parte. Ninguém, sozinho, cruza o timing do CPF com o caixa da empresa e com o resto do patrimônio: concentração, liquidez, sucessão.</p>
+
+    <p>Se houver adicional, ele é pago na declaração de 2027. Alguém precisa dizer hoje de onde sai esse dinheiro. Casar as pontas é uma disciplina separada, e ninguém nessa lista foi contratado para exercê-la. É o que eu faço como planejador: fee-only, sem prateleira de produto, remuneração paga pelo cliente. O valor é definido caso a caso, e <a href="/quanto-custa-planejamento-financeiro-fee-only">quanto custa</a> está explicado no site, assim como o trabalho com o <a href="/founder">founder</a> e com o <a href="/executivo">executivo com equity</a>.</p>
+
+    <p>Se você está nessa virada de ano, comece pelo Teste dos 90 Dias, na <a href="/teste-90-dias?origem=insights-imposto-minimo&amp;perfil=founder">versão para founder</a> ou na <a href="/teste-90-dias?origem=insights-imposto-minimo&amp;perfil=executivo">versão para executivo</a>. Seis perguntas, resultado na tela.</p>
+
+    <p>Nada disso substitui a leitura da lei, das normas da Receita e a conta com o seu contador e o seu advogado. Este texto descreve a regra como estava publicada em 30 de novembro de 2026 e organiza perguntas. Não é recomendação tributária para o seu caso. — Marcelo Siqueira, CFP®</p>
+
+    <aside class="porta">
+      <span class="label">Trilha: Equity executivo · Founder</span>
+      <p>Este artigo cruza as duas trilhas: a retirada do founder pela empresa e a remuneração variável e o equity do executivo.</p>
+      <a href="/executivo">Arquitetura patrimonial para o executivo com equity →</a>
+    </aside>
+
+    <div class="cta-block">
+      <h2>Ponha o seu fim de ano em ordem antes de 31/12</h2>
+      <p>Uma conversa para olhar o CPF, a empresa e o resto do patrimônio na mesma mesa, e sair com a lista do que decidir e com quem.</p>
+      <a class="btn" href="/contato?origem=insights-imposto-minimo">Iniciar conversa</a>
+    </div>
+
+  </div>
+</article>
+
+<!-- ─── FAQ (VISÍVEL — bate 1:1 com o FAQPage JSON-LD acima) ─ -->
+
+<section class="faq" id="perguntas-frequentes">
+  <div class="prose">
+    <h2>Perguntas frequentes</h2>
+
+    <details>
+      <summary>Quem entra no imposto mínimo de até 10%?</summary>
+      <p>Entra a pessoa física cuja soma de todos os rendimentos recebidos no ano-calendário seja <a href="https://www.planalto.gov.br/ccivil_03/_Ato2023-2026/2025/Lei/L15270.htm" target="_blank" rel="noopener">superior a R$ 600.000,00</a>, a partir do ano-calendário de 2026, com apuração na declaração do exercício de 2027. A alíquota só chega a 10% a partir de R$ 1.200.000,00; entre esses dois valores, ela sobe de forma linear, pela fórmula da Lei 15.270/2025. A base é larga (inclui rendimentos isentos e de tributação exclusiva, com as exclusões expressas da lei), e do imposto apurado ainda se abate o que já foi pago e, quando couber, o redutor dos lucros já tributados na empresa. Se o IR que você já paga cobrir o mínimo, o adicional é zero. Confira os valores e o enquadramento no texto da lei, com o seu contador. — Marcelo Siqueira, CFP®</p>
+    </details>
+
+    <details>
+      <summary>A alíquota é sempre 10%?</summary>
+      <p>Não. A alíquota chega a 10% a partir de R$ 1.200.000,00 de rendimentos no ano. Entre R$ 600.000,00 e R$ 1.200.000,00, ela cresce de forma linear, pela <a href="https://www.planalto.gov.br/ccivil_03/_Ato2023-2026/2025/Lei/L15270.htm" target="_blank" rel="noopener">fórmula da lei</a>: Alíquota % = (REND / 60.000) − 10. E alíquota vezes base é o mínimo teórico, antes de abater o imposto já pago e o redutor.</p>
+    </details>
+
+    <details>
+      <summary>Dividendos, bônus e RSU entram na conta?</summary>
+      <p>Os dividendos pagos em 2026 entram, salvo os lucros de resultados até 2025 que cumpram as condições da lei. Bônus e RSU não são nomeados na lei: a base é a soma dos rendimentos recebidos, e o enquadramento de cada evento (vesting, entrega, venda no Brasil ou no exterior) deve ser confirmado com o contador.</p>
+    </details>
+
+    <details>
+      <summary>Se a empresa já retém 10% no dividendo, ainda pago algo na declaração de 2027?</summary>
+      <p>A retenção de 10% é um adiantamento, não o acerto final. Ela vale, a partir de 2026, quando uma mesma empresa paga a uma mesma pessoa física residente <a href="https://www.planalto.gov.br/ccivil_03/_Ato2023-2026/2025/Lei/L15270.htm" target="_blank" rel="noopener">mais de R$ 50.000,00</a> de lucros e dividendos no mesmo mês, e incide sobre o total do mês. Se a soma anual ficar abaixo de R$ 600.000,00, a <a href="https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/perguntas-e-respostas/dirf/manual_padrao_rfb_per_tributacao_cotin_v-19-12-2025.pdf" target="_blank" rel="noopener">Receita Federal afirma</a> que essa retenção pode ser restituída. Se a soma passar de R$ 600.000,00, a retenção entra no ajuste da declaração de 2027: primeiro chega-se ao mínimo devido (que não pode ser negativo); só depois a retenção entra no saldo a pagar ou a restituir. Como fica a retenção que passar do mínimo devido é conta para fazer com o contador, na declaração. O que define o adicional, se houver, é a conta anual, não a retenção do mês. — Marcelo Siqueira, CFP®</p>
+    </details>
+
+    <details>
+      <summary>O imposto que a empresa já pagou (IRPJ e CSLL) reduz o que eu pago?</summary>
+      <p>A Lei 15.270/2025 prevê um redutor quando a alíquota efetiva dos lucros na empresa, somada à alíquota efetiva da tributação mínima na pessoa física, ultrapassa o teto nominal de IRPJ e CSLL — <a href="https://www.planalto.gov.br/ccivil_03/_Ato2023-2026/2025/Lei/L15270.htm" target="_blank" rel="noopener">34% na regra geral</a>, com percentuais maiores em alguns setores. O redutor não é automático: a lei o condiciona à apresentação de demonstrações financeiras, na forma de regulamento, e a Receita poderá calculá-lo na declaração pré-preenchida a partir do que a empresa informar. Para lucros de anos já encerrados, peça à empresa as demonstrações e a apuração do IRPJ e da CSLL. Para lucros de 2026, o exercício ainda não fechou: o que dá para pedir agora é o cronograma de fechamento, o regime e se a empresa vai usar o cálculo simplificado. Feche a conta com o contador. — Marcelo Siqueira, CFP®</p>
+    </details>
+
+    <details>
+      <summary>Um aporte em previdência reduz a base do imposto mínimo?</summary>
+      <p>A lei não diz que sim. A <a href="https://www.planalto.gov.br/ccivil_03/_Ato2023-2026/2025/Lei/L15270.htm" target="_blank" rel="noopener">lista de exclusões da base</a> é taxativa e não menciona contribuição a PGBL ou VGBL. O aporte pode reduzir o IRPF habitual, mas não dá para assumir que reduz a base da tributação mínima. Leve a pergunta ao contador.</p>
+    </details>
+
+    <details>
+      <summary>Até quando preciso decidir, e quando isso aparece na declaração?</summary>
+      <p>A base é a soma dos rendimentos recebidos até 31 de dezembro de 2026. A apuração aparece na declaração do <a href="https://www.planalto.gov.br/ccivil_03/_Ato2023-2026/2025/Lei/L15270.htm" target="_blank" rel="noopener">exercício de 2027</a>. A lei fixa o exercício e o ano-calendário, não a data de entrega da declaração, que depende de norma da Receita.</p>
+    </details>
+
+    <details>
+      <summary>Se os dividendos passam por uma holding, o que muda?</summary>
+      <p>É uma pergunta para o contador e o advogado societário. A retenção mensal, como está escrita na lei, trata de uma empresa pagando a uma pessoa física. Quando há uma holding no meio, o efeito na retenção e na base anual precisa ser analisado no seu caso. Para o contexto da estrutura, veja <a href="/insights/holding-familiar-vale-a-pena">se a holding familiar vale a pena</a>.</p>
+    </details>
+
+    <details>
+      <summary>Declaração conjunta muda a soma dos R$ 600 mil?</summary>
+      <p>A lei fala na soma dos rendimentos recebidos pela pessoa física. Até a data deste texto, não localizei regra específica para a declaração em conjunto. Confirme com o contador antes de definir o formato da declaração.</p>
+    </details>
+
+    <details>
+      <summary>Como entram PLR e 13º?</summary>
+      <p>A lei não os nomeia. A base inclui rendimentos de tributação exclusiva na fonte, e a lei permite deduzir do mínimo o IR exclusivo na fonte sobre rendimentos da base. Como isso se aplica à sua PLR e ao seu 13º é pergunta para o contador.</p>
+    </details>
+
+    <details>
+      <summary>Antecipar uma parcela de lucro de 2025 já aprovada quebra os termos originais da aprovação?</summary>
+      <p>Depende do ato de aprovação e de como a antecipação for feita. A exclusão dos lucros até 2025 exige, entre outras condições, que o pagamento observe os termos previstos no ato de aprovação e que os valores sejam exigíveis nos termos da legislação civil ou empresarial. Leve a pergunta ao contador e ao advogado societário antes de pagar.</p>
+    </details>
+  </div>
+</section>
+
+<!-- ─── DIAGNÓSTICO (lead magnet) ─────────────────────────── -->
+<section class="prose" style="padding-bottom:72px;">
+  <div class="dx-band">
+    <div class="dx-copy">
+      <div class="eyebrow">Diagnóstico</div>
+      <h2>Onde o seu patrimônio trava se o evento chegar antes da estrutura?</h2>
+      <p>Seis perguntas, sem cadastro. Você vê o seu índice de exposição patrimonial na hora — concentração, liquidez em 90 dias, evento à vista — direto na tela.</p>
+    </div>
+    <a class="btn" href="/teste-90-dias?origem=insights-imposto-minimo&amp;perfil=founder">Fazer o Teste dos 90 Dias</a>
+  </div>
+
+</section>
+
+<!-- ─── FOOTER ───────────────────────────────────────────── -->
+<footer class="site-foot">
+  <div class="wrap">
+    <div>
+      <div class="brand">Marcelo Siqueira <span style="color:var(--vectis-brass);font-size:12px;">CFP®</span></div>
+      <p style="margin-top:8px;max-width:340px;">Arquitetura patrimonial fee-only para executivos com equity, founders e famílias empresárias. Sem prateleira de produto; remuneração paga pelo cliente.</p>
+    </div>
+    <div class="foot-links">
+      <p><a href="/executivo">Para o executivo com equity</a></p>
+      <p><a href="/founder">Para o founder e a família empresária</a></p>
+      <p><a href="/insights">Blog</a></p>
+      <p><a href="/na-midia">Na mídia</a></p>
+      <p><a href="/teste-90-dias">Teste dos 90 Dias</a></p>
+      <p><a href="/contato">Iniciar conversa</a></p>
+      <div class="social">
+        <a href="https://www.linkedin.com/in/marcelosiqueiracfp" rel="me noopener" target="_blank">LinkedIn</a>
+        <a href="https://www.youtube.com/@marcelosiqueiracfp" rel="me noopener" target="_blank">YouTube</a>
+        <a href="https://www.instagram.com/marcelosiqueiracfp" rel="me noopener" target="_blank">Instagram</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
